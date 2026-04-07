@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Gate">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="1.4856 1.3162 1.6989E-06"
+        rpy="0 0 0" />
+      <mass
+        value="2.4577" />
+      <inertia
+        ixx="0.20843"
+        ixy="-0.00030714"
+        ixz="2.5E-06"
+        iyy="1.178"
+        iyz="2.6107E-07"
+        izz="1.3863" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="red_Link">
+    <inertial>
+      <origin
+        xyz="1.4859 0.6096 -8.0804E-19"
+        rpy="0 0 0" />
+      <mass
+        value="5.4056" />
+      <inertia
+        ixx="0.16941"
+        ixy="-1.2824E-34"
+        ixz="-2.3784E-38"
+        iyy="0.0040324"
+        iyz="1.7212E-20"
+        izz="0.16941" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/red_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.50196 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/red_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="red_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.14605"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="red_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="black_Link">
+    <inertial>
+      <origin
+        xyz="1.4859 0 -8.0804E-19"
+        rpy="0 0 0" />
+      <mass
+        value="5.4056" />
+      <inertia
+        ixx="0.16941"
+        ixy="-1.2824E-34"
+        ixz="-2.3784E-38"
+        iyy="0.0040324"
+        iyz="-5.3356E-19"
+        izz="0.16941" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/black_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Gate/meshes/black_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="black_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.75565"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="black_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
